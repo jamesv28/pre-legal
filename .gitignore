@@ -135,3 +135,7 @@ Desktop.ini
 # Claude Code local settings
 # ---------------------------------------------------------------
 .claude/settings.local.json
+
+# Local SQLite database (recreated on each start)
+backend/data/
+*.db
